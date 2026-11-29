@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T13:01:29.874419+08:00",
+  "updated_at": "2026-11-29T08:02:14.371889+08:00",
   "items": {
     "water-spinach": {
       "latest_price": null,
@@ -14000,13 +14000,9 @@
       ]
     },
     "tomato": {
-      "latest_price": 63.47,
-      "latest_date": "2026-11-28",
+      "latest_price": 65.16,
+      "latest_date": "2026-11-29",
       "trend_7d": [
-        {
-          "date": "2026-11-22",
-          "price": 70.2
-        },
         {
           "date": "2026-11-23",
           "price": 73.33
@@ -14021,45 +14017,49 @@
         },
         {
           "date": "2026-11-26",
-          "price": 88.07
+          "price": 88.13
         },
         {
           "date": "2026-11-27",
-          "price": 72.82
+          "price": 72.85
         },
         {
           "date": "2026-11-28",
-          "price": 63.47
+          "price": 63.54
+        },
+        {
+          "date": "2026-11-29",
+          "price": 65.16
         }
       ],
       "top_markets": [
         {
           "market": "台北一",
-          "price": 78.69,
-          "volume": 34323.0
+          "price": 67.37,
+          "volume": 30611.0
         },
         {
           "market": "台北二",
-          "price": 66.86,
-          "volume": 17145.0
-        },
-        {
-          "market": "屏東市",
-          "price": 32.69,
-          "volume": 13901.0
-        },
-        {
-          "market": "桃 農",
-          "price": 60.53,
-          "volume": 7423.0
+          "price": 72.62,
+          "volume": 10266.0
         },
         {
           "market": "高雄市",
-          "price": 73.02,
-          "volume": 6811.0
+          "price": 65.86,
+          "volume": 6920.0
+        },
+        {
+          "market": "屏東市",
+          "price": 41.21,
+          "volume": 5080.0
+        },
+        {
+          "market": "溪湖鎮",
+          "price": 49.96,
+          "volume": 1800.0
         }
       ],
-      "coverage": 149,
+      "coverage": 135,
       "variants": [
         {
           "sub_type": "其他",
@@ -14119,156 +14119,137 @@
         },
         {
           "sub_type": "牛番茄",
-          "latest_price": 68.46,
-          "latest_date": "2026-11-28",
-          "coverage": 83,
+          "latest_price": 67.48,
+          "latest_date": "2026-11-29",
+          "coverage": 77,
           "raw_latest_rows": [
             {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
+              "roc_date": "115/11/29",
+              "date": "2026-11-29",
               "market_no": "104",
               "market": "台北二",
               "product_code": "FJ3",
               "product_main": "番茄",
               "product_sub": "牛番茄",
-              "avg_price": 67.0,
-              "volume": 15929.0,
-              "volume_raw": "15,929"
+              "avg_price": 75.6,
+              "volume": 8518.0,
+              "volume_raw": "8,518"
             },
             {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
+              "roc_date": "115/11/29",
+              "date": "2026-11-29",
               "market_no": "109",
               "market": "台北一",
               "product_code": "FJ3",
               "product_main": "番茄",
               "product_sub": "牛番茄",
-              "avg_price": 79.1,
-              "volume": 32237.0,
-              "volume_raw": "32,237"
+              "avg_price": 68.6,
+              "volume": 25657.0,
+              "volume_raw": "25,657"
             },
             {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
-              "market_no": "220",
-              "market": "板橋區",
-              "product_code": "FJ3",
-              "product_main": "番茄",
-              "product_sub": "牛番茄",
-              "avg_price": 59.9,
-              "volume": 5476.0,
-              "volume_raw": "5,476"
-            },
-            {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
-              "market_no": "241",
-              "market": "三重區",
-              "product_code": "FJ3",
-              "product_main": "番茄",
-              "product_sub": "牛番茄",
-              "avg_price": 62.5,
-              "volume": 5384.0,
-              "volume_raw": "5,384"
-            },
-            {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
-              "market_no": "338",
-              "market": "桃 農",
-              "product_code": "FJ3",
-              "product_main": "番茄",
-              "product_sub": "牛番茄",
-              "avg_price": 60.3,
-              "volume": 6783.0,
-              "volume_raw": "6,783"
-            },
-            {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
-              "market_no": "400",
-              "market": "台中市",
-              "product_code": "FJ3",
-              "product_main": "番茄",
-              "product_sub": "牛番茄",
-              "avg_price": 47.4,
-              "volume": 5847.0,
-              "volume_raw": "5,847"
-            },
-            {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
-              "market_no": "420",
-              "market": "豐原區",
-              "product_code": "FJ3",
-              "product_main": "番茄",
-              "product_sub": "牛番茄",
-              "avg_price": 61.2,
-              "volume": 340.0,
-              "volume_raw": "340"
-            },
-            {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
+              "roc_date": "115/11/29",
+              "date": "2026-11-29",
               "market_no": "514",
               "market": "溪湖鎮",
               "product_code": "FJ3",
               "product_main": "番茄",
               "product_sub": "牛番茄",
-              "avg_price": 56.7,
-              "volume": 1515.0,
-              "volume_raw": "1,515"
+              "avg_price": 47.4,
+              "volume": 1501.0,
+              "volume_raw": "1,501"
             },
             {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
-              "market_no": "540",
-              "market": "南投市",
-              "product_code": "FJ3",
-              "product_main": "番茄",
-              "product_sub": "牛番茄",
-              "avg_price": 51.4,
-              "volume": 813.0,
-              "volume_raw": "813"
-            },
-            {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
+              "roc_date": "115/11/29",
+              "date": "2026-11-29",
               "market_no": "800",
               "market": "高雄市",
               "product_code": "FJ3",
               "product_main": "番茄",
               "product_sub": "牛番茄",
-              "avg_price": 72.7,
-              "volume": 6321.0,
-              "volume_raw": "6,321"
+              "avg_price": 65.3,
+              "volume": 6496.0,
+              "volume_raw": "6,496"
             },
             {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
-              "market_no": "830",
-              "market": "鳳山區",
-              "product_code": "FJ3",
-              "product_main": "番茄",
-              "product_sub": "牛番茄",
-              "avg_price": 35.9,
-              "volume": 460.0,
-              "volume_raw": "460"
-            },
-            {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
+              "roc_date": "115/11/29",
+              "date": "2026-11-29",
               "market_no": "900",
               "market": "屏東市",
               "product_code": "FJ3",
               "product_main": "番茄",
               "product_sub": "牛番茄",
-              "avg_price": 58.0,
-              "volume": 3818.0,
-              "volume_raw": "3,818"
+              "avg_price": 51.7,
+              "volume": 3399.0,
+              "volume_raw": "3,399"
             }
           ],
           "recent_raw_by_date": [
+            {
+              "date": "2026-11-29",
+              "rows": [
+                {
+                  "roc_date": "115/11/29",
+                  "date": "2026-11-29",
+                  "market_no": "104",
+                  "market": "台北二",
+                  "product_code": "FJ3",
+                  "product_main": "番茄",
+                  "product_sub": "牛番茄",
+                  "avg_price": 75.6,
+                  "volume": 8518.0,
+                  "volume_raw": "8,518"
+                },
+                {
+                  "roc_date": "115/11/29",
+                  "date": "2026-11-29",
+                  "market_no": "109",
+                  "market": "台北一",
+                  "product_code": "FJ3",
+                  "product_main": "番茄",
+                  "product_sub": "牛番茄",
+                  "avg_price": 68.6,
+                  "volume": 25657.0,
+                  "volume_raw": "25,657"
+                },
+                {
+                  "roc_date": "115/11/29",
+                  "date": "2026-11-29",
+                  "market_no": "514",
+                  "market": "溪湖鎮",
+                  "product_code": "FJ3",
+                  "product_main": "番茄",
+                  "product_sub": "牛番茄",
+                  "avg_price": 47.4,
+                  "volume": 1501.0,
+                  "volume_raw": "1,501"
+                },
+                {
+                  "roc_date": "115/11/29",
+                  "date": "2026-11-29",
+                  "market_no": "800",
+                  "market": "高雄市",
+                  "product_code": "FJ3",
+                  "product_main": "番茄",
+                  "product_sub": "牛番茄",
+                  "avg_price": 65.3,
+                  "volume": 6496.0,
+                  "volume_raw": "6,496"
+                },
+                {
+                  "roc_date": "115/11/29",
+                  "date": "2026-11-29",
+                  "market_no": "900",
+                  "market": "屏東市",
+                  "product_code": "FJ3",
+                  "product_main": "番茄",
+                  "product_sub": "牛番茄",
+                  "avg_price": 51.7,
+                  "volume": 3399.0,
+                  "volume_raw": "3,399"
+                }
+              ]
+            },
             {
               "date": "2026-11-28",
               "rows": [
@@ -14415,6 +14396,18 @@
                   "avg_price": 58.0,
                   "volume": 3818.0,
                   "volume_raw": "3,818"
+                },
+                {
+                  "roc_date": "115/11/28",
+                  "date": "2026-11-28",
+                  "market_no": "950",
+                  "market": "花蓮市",
+                  "product_code": "FJ3",
+                  "product_main": "番茄",
+                  "product_sub": "牛番茄",
+                  "avg_price": 71.3,
+                  "volume": 767.0,
+                  "volume_raw": "767"
                 }
               ]
             },
@@ -14592,6 +14585,18 @@
                 {
                   "roc_date": "115/11/27",
                   "date": "2026-11-27",
+                  "market_no": "930",
+                  "market": "台東市",
+                  "product_code": "FJ3",
+                  "product_main": "番茄",
+                  "product_sub": "牛番茄",
+                  "avg_price": 90.0,
+                  "volume": 242.0,
+                  "volume_raw": "242"
+                },
+                {
+                  "roc_date": "115/11/27",
+                  "date": "2026-11-27",
                   "market_no": "950",
                   "market": "花蓮市",
                   "product_code": "FJ3",
@@ -14602,313 +14607,142 @@
                   "volume_raw": "303"
                 }
               ]
-            },
-            {
-              "date": "2026-11-26",
-              "rows": [
-                {
-                  "roc_date": "115/11/26",
-                  "date": "2026-11-26",
-                  "market_no": "420",
-                  "market": "豐原區",
-                  "product_code": "FJ3",
-                  "product_main": "番茄",
-                  "product_sub": "牛番茄",
-                  "avg_price": 54.5,
-                  "volume": 460.0,
-                  "volume_raw": "460"
-                },
-                {
-                  "roc_date": "115/11/26",
-                  "date": "2026-11-26",
-                  "market_no": "514",
-                  "market": "溪湖鎮",
-                  "product_code": "FJ3",
-                  "product_main": "番茄",
-                  "product_sub": "牛番茄",
-                  "avg_price": 50.7,
-                  "volume": 1222.0,
-                  "volume_raw": "1,222"
-                },
-                {
-                  "roc_date": "115/11/26",
-                  "date": "2026-11-26",
-                  "market_no": "540",
-                  "market": "南投市",
-                  "product_code": "FJ3",
-                  "product_main": "番茄",
-                  "product_sub": "牛番茄",
-                  "avg_price": 45.1,
-                  "volume": 330.0,
-                  "volume_raw": "330"
-                },
-                {
-                  "roc_date": "115/11/26",
-                  "date": "2026-11-26",
-                  "market_no": "648",
-                  "market": "西螺鎮",
-                  "product_code": "FJ3",
-                  "product_main": "番茄",
-                  "product_sub": "牛番茄",
-                  "avg_price": 92.5,
-                  "volume": 23990.0,
-                  "volume_raw": "23,990"
-                },
-                {
-                  "roc_date": "115/11/26",
-                  "date": "2026-11-26",
-                  "market_no": "800",
-                  "market": "高雄市",
-                  "product_code": "FJ3",
-                  "product_main": "番茄",
-                  "product_sub": "牛番茄",
-                  "avg_price": 103.5,
-                  "volume": 2378.0,
-                  "volume_raw": "2,378"
-                },
-                {
-                  "roc_date": "115/11/26",
-                  "date": "2026-11-26",
-                  "market_no": "830",
-                  "market": "鳳山區",
-                  "product_code": "FJ3",
-                  "product_main": "番茄",
-                  "product_sub": "牛番茄",
-                  "avg_price": 35.5,
-                  "volume": 510.0,
-                  "volume_raw": "510"
-                },
-                {
-                  "roc_date": "115/11/26",
-                  "date": "2026-11-26",
-                  "market_no": "950",
-                  "market": "花蓮市",
-                  "product_code": "FJ3",
-                  "product_main": "番茄",
-                  "product_sub": "牛番茄",
-                  "avg_price": 104.5,
-                  "volume": 415.0,
-                  "volume_raw": "415"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "sub_type": "粉柿",
-          "latest_price": 30.97,
-          "latest_date": "2026-11-22",
-          "coverage": 3,
-          "raw_latest_rows": [
-            {
-              "roc_date": "115/11/22",
-              "date": "2026-11-22",
-              "market_no": "104",
-              "market": "台北二",
-              "product_code": "FJ2",
-              "product_main": "番茄",
-              "product_sub": "粉柿",
-              "avg_price": 55.0,
-              "volume": 10.0,
-              "volume_raw": "10"
-            },
-            {
-              "roc_date": "115/11/22",
-              "date": "2026-11-22",
-              "market_no": "241",
-              "market": "三重區",
-              "product_code": "FJ2",
-              "product_main": "番茄",
-              "product_sub": "粉柿",
-              "avg_price": 60.0,
-              "volume": 9.0,
-              "volume_raw": "9"
-            },
-            {
-              "roc_date": "115/11/22",
-              "date": "2026-11-22",
-              "market_no": "400",
-              "market": "台中市",
-              "product_code": "FJ2",
-              "product_main": "番茄",
-              "product_sub": "粉柿",
-              "avg_price": 12.4,
-              "volume": 27.0,
-              "volume_raw": "27"
-            }
-          ],
-          "recent_raw_by_date": [
-            {
-              "date": "2026-11-22",
-              "rows": [
-                {
-                  "roc_date": "115/11/22",
-                  "date": "2026-11-22",
-                  "market_no": "104",
-                  "market": "台北二",
-                  "product_code": "FJ2",
-                  "product_main": "番茄",
-                  "product_sub": "粉柿",
-                  "avg_price": 55.0,
-                  "volume": 10.0,
-                  "volume_raw": "10"
-                },
-                {
-                  "roc_date": "115/11/22",
-                  "date": "2026-11-22",
-                  "market_no": "241",
-                  "market": "三重區",
-                  "product_code": "FJ2",
-                  "product_main": "番茄",
-                  "product_sub": "粉柿",
-                  "avg_price": 60.0,
-                  "volume": 9.0,
-                  "volume_raw": "9"
-                },
-                {
-                  "roc_date": "115/11/22",
-                  "date": "2026-11-22",
-                  "market_no": "400",
-                  "market": "台中市",
-                  "product_code": "FJ2",
-                  "product_main": "番茄",
-                  "product_sub": "粉柿",
-                  "avg_price": 12.4,
-                  "volume": 27.0,
-                  "volume_raw": "27"
-                }
-              ]
             }
           ]
         },
         {
           "sub_type": "黑柿",
-          "latest_price": 38.71,
-          "latest_date": "2026-11-28",
-          "coverage": 61,
+          "latest_price": 53.56,
+          "latest_date": "2026-11-29",
+          "coverage": 56,
           "raw_latest_rows": [
             {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
+              "roc_date": "115/11/29",
+              "date": "2026-11-29",
               "market_no": "104",
               "market": "台北二",
               "product_code": "FJ1",
               "product_main": "番茄",
               "product_sub": "黑柿",
-              "avg_price": 65.0,
-              "volume": 1216.0,
-              "volume_raw": "1,216"
+              "avg_price": 58.1,
+              "volume": 1748.0,
+              "volume_raw": "1,748"
             },
             {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
+              "roc_date": "115/11/29",
+              "date": "2026-11-29",
               "market_no": "109",
               "market": "台北一",
               "product_code": "FJ1",
               "product_main": "番茄",
               "product_sub": "黑柿",
-              "avg_price": 72.4,
-              "volume": 2086.0,
-              "volume_raw": "2,086"
+              "avg_price": 61.0,
+              "volume": 4954.0,
+              "volume_raw": "4,954"
             },
             {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
-              "market_no": "220",
-              "market": "板橋區",
-              "product_code": "FJ1",
-              "product_main": "番茄",
-              "product_sub": "黑柿",
-              "avg_price": 49.8,
-              "volume": 270.0,
-              "volume_raw": "270"
-            },
-            {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
-              "market_no": "241",
-              "market": "三重區",
-              "product_code": "FJ1",
-              "product_main": "番茄",
-              "product_sub": "黑柿",
-              "avg_price": 55.4,
-              "volume": 945.0,
-              "volume_raw": "945"
-            },
-            {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
-              "market_no": "338",
-              "market": "桃 農",
-              "product_code": "FJ1",
-              "product_main": "番茄",
-              "product_sub": "黑柿",
-              "avg_price": 63.0,
-              "volume": 640.0,
-              "volume_raw": "640"
-            },
-            {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
-              "market_no": "400",
-              "market": "台中市",
-              "product_code": "FJ1",
-              "product_main": "番茄",
-              "product_sub": "黑柿",
-              "avg_price": 28.8,
-              "volume": 642.0,
-              "volume_raw": "642"
-            },
-            {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
+              "roc_date": "115/11/29",
+              "date": "2026-11-29",
               "market_no": "514",
               "market": "溪湖鎮",
               "product_code": "FJ1",
               "product_main": "番茄",
               "product_sub": "黑柿",
-              "avg_price": 69.6,
-              "volume": 454.0,
-              "volume_raw": "454"
+              "avg_price": 62.8,
+              "volume": 299.0,
+              "volume_raw": "299"
             },
             {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
+              "roc_date": "115/11/29",
+              "date": "2026-11-29",
               "market_no": "800",
               "market": "高雄市",
               "product_code": "FJ1",
               "product_main": "番茄",
               "product_sub": "黑柿",
-              "avg_price": 77.1,
-              "volume": 490.0,
-              "volume_raw": "490"
+              "avg_price": 74.5,
+              "volume": 424.0,
+              "volume_raw": "424"
             },
             {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
-              "market_no": "830",
-              "market": "鳳山區",
-              "product_code": "FJ1",
-              "product_main": "番茄",
-              "product_sub": "黑柿",
-              "avg_price": 20.0,
-              "volume": 300.0,
-              "volume_raw": "300"
-            },
-            {
-              "roc_date": "115/11/28",
-              "date": "2026-11-28",
+              "roc_date": "115/11/29",
+              "date": "2026-11-29",
               "market_no": "900",
               "market": "屏東市",
               "product_code": "FJ1",
               "product_main": "番茄",
               "product_sub": "黑柿",
-              "avg_price": 23.1,
-              "volume": 10083.0,
-              "volume_raw": "10,083"
+              "avg_price": 20.0,
+              "volume": 1681.0,
+              "volume_raw": "1,681"
             }
           ],
           "recent_raw_by_date": [
+            {
+              "date": "2026-11-29",
+              "rows": [
+                {
+                  "roc_date": "115/11/29",
+                  "date": "2026-11-29",
+                  "market_no": "104",
+                  "market": "台北二",
+                  "product_code": "FJ1",
+                  "product_main": "番茄",
+                  "product_sub": "黑柿",
+                  "avg_price": 58.1,
+                  "volume": 1748.0,
+                  "volume_raw": "1,748"
+                },
+                {
+                  "roc_date": "115/11/29",
+                  "date": "2026-11-29",
+                  "market_no": "109",
+                  "market": "台北一",
+                  "product_code": "FJ1",
+                  "product_main": "番茄",
+                  "product_sub": "黑柿",
+                  "avg_price": 61.0,
+                  "volume": 4954.0,
+                  "volume_raw": "4,954"
+                },
+                {
+                  "roc_date": "115/11/29",
+                  "date": "2026-11-29",
+                  "market_no": "514",
+                  "market": "溪湖鎮",
+                  "product_code": "FJ1",
+                  "product_main": "番茄",
+                  "product_sub": "黑柿",
+                  "avg_price": 62.8,
+                  "volume": 299.0,
+                  "volume_raw": "299"
+                },
+                {
+                  "roc_date": "115/11/29",
+                  "date": "2026-11-29",
+                  "market_no": "800",
+                  "market": "高雄市",
+                  "product_code": "FJ1",
+                  "product_main": "番茄",
+                  "product_sub": "黑柿",
+                  "avg_price": 74.5,
+                  "volume": 424.0,
+                  "volume_raw": "424"
+                },
+                {
+                  "roc_date": "115/11/29",
+                  "date": "2026-11-29",
+                  "market_no": "900",
+                  "market": "屏東市",
+                  "product_code": "FJ1",
+                  "product_main": "番茄",
+                  "product_sub": "黑柿",
+                  "avg_price": 20.0,
+                  "volume": 1681.0,
+                  "volume_raw": "1,681"
+                }
+              ]
+            },
             {
               "date": "2026-11-28",
               "rows": [
@@ -15031,6 +14865,18 @@
                   "avg_price": 23.1,
                   "volume": 10083.0,
                   "volume_raw": "10,083"
+                },
+                {
+                  "roc_date": "115/11/28",
+                  "date": "2026-11-28",
+                  "market_no": "950",
+                  "market": "花蓮市",
+                  "product_code": "FJ1",
+                  "product_main": "番茄",
+                  "product_sub": "黑柿",
+                  "avg_price": 70.9,
+                  "volume": 254.0,
+                  "volume_raw": "254"
                 }
               ]
             },
@@ -15180,47 +15026,6 @@
                   "avg_price": 95.5,
                   "volume": 60.0,
                   "volume_raw": "60"
-                }
-              ]
-            },
-            {
-              "date": "2026-11-26",
-              "rows": [
-                {
-                  "roc_date": "115/11/26",
-                  "date": "2026-11-26",
-                  "market_no": "514",
-                  "market": "溪湖鎮",
-                  "product_code": "FJ1",
-                  "product_main": "番茄",
-                  "product_sub": "黑柿",
-                  "avg_price": 62.8,
-                  "volume": 685.0,
-                  "volume_raw": "685"
-                },
-                {
-                  "roc_date": "115/11/26",
-                  "date": "2026-11-26",
-                  "market_no": "800",
-                  "market": "高雄市",
-                  "product_code": "FJ1",
-                  "product_main": "番茄",
-                  "product_sub": "黑柿",
-                  "avg_price": 80.5,
-                  "volume": 410.0,
-                  "volume_raw": "410"
-                },
-                {
-                  "roc_date": "115/11/26",
-                  "date": "2026-11-26",
-                  "market_no": "830",
-                  "market": "鳳山區",
-                  "product_code": "FJ1",
-                  "product_main": "番茄",
-                  "product_sub": "黑柿",
-                  "avg_price": 20.0,
-                  "volume": 400.0,
-                  "volume_raw": "400"
                 }
               ]
             }
