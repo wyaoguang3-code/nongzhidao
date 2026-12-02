@@ -1,17 +1,12 @@
 {
   "code": "45",
   "name": "草莓",
-  "updated_at": "2026-12-01T14:26:04.060422+08:00",
+  "updated_at": "2026-12-02T14:21:42.707332+08:00",
   "latest_price": {
-    "date": "2026-12-01",
-    "price": 207.78
+    "date": "2026-12-02",
+    "price": 215.14
   },
   "daily": [
-    {
-      "date": "2006-12-07",
-      "price": 70.2,
-      "volume": 4889.0
-    },
     {
       "date": "2006-12-08",
       "price": 92.05,
@@ -17036,13 +17031,18 @@
       "date": "2026-12-01",
       "price": 207.78,
       "volume": 3132.0
+    },
+    {
+      "date": "2026-12-02",
+      "price": 215.14,
+      "volume": 3392.0
     }
   ],
   "weekly": [
     {
       "key": "2006-W49",
-      "price": 76.91,
-      "volume": 20711.0
+      "price": 78.98,
+      "volume": 15822.0
     },
     {
       "key": "2006-W50",
@@ -20271,15 +20271,15 @@
     },
     {
       "key": "2026-W49",
-      "price": 207.78,
-      "volume": 3132.0
+      "price": 211.61,
+      "volume": 6524.0
     }
   ],
   "monthly": [
     {
       "key": "2006-12",
-      "price": 69.58,
-      "volume": 164465.0
+      "price": 69.56,
+      "volume": 159576.0
     },
     {
       "key": "2007-01",
@@ -21148,15 +21148,15 @@
     },
     {
       "key": "2026-12",
-      "price": 207.78,
-      "volume": 3132.0
+      "price": 211.61,
+      "volume": 6524.0
     }
   ],
   "yearly": [
     {
       "key": "2006",
-      "price": 69.58,
-      "volume": 164465.0
+      "price": 69.56,
+      "volume": 159576.0
     },
     {
       "key": "2007",
@@ -21255,8 +21255,8 @@
     },
     {
       "key": "2026",
-      "price": 131.52,
-      "volume": 1559475.0
+      "price": 131.71,
+      "volume": 1562867.0
     }
   ],
   "market_compare": {
@@ -21264,55 +21264,65 @@
     "markets_volume": [
       {
         "market": "台中市",
-        "price": 214.5,
-        "volume": 1120.0
+        "price": 215.69,
+        "volume": 2998.0
       },
       {
         "market": "台北一",
-        "price": 220.1,
-        "volume": 720.0
-      },
-      {
-        "market": "三重區",
-        "price": 181.9,
-        "volume": 677.0
+        "price": 214.71,
+        "volume": 1193.0
       },
       {
         "market": "台北二",
-        "price": 202.2,
-        "volume": 507.0
+        "price": 191.36,
+        "volume": 1032.0
+      },
+      {
+        "market": "三重區",
+        "price": 209.89,
+        "volume": 983.0
       },
       {
         "market": "高雄市",
-        "price": 244.4,
-        "volume": 108.0
+        "price": 232.7,
+        "volume": 312.0
+      },
+      {
+        "market": "板橋區",
+        "price": 220.0,
+        "volume": 6.0
       }
     ],
     "markets_price": [
       {
-        "market": "三重區",
-        "price": 181.9,
-        "volume": 677.0
-      },
-      {
         "market": "台北二",
-        "price": 202.2,
-        "volume": 507.0
+        "price": 191.36,
+        "volume": 1032.0
       },
       {
-        "market": "台中市",
-        "price": 214.5,
-        "volume": 1120.0
+        "market": "三重區",
+        "price": 209.89,
+        "volume": 983.0
       },
       {
         "market": "台北一",
-        "price": 220.1,
-        "volume": 720.0
+        "price": 214.71,
+        "volume": 1193.0
+      },
+      {
+        "market": "台中市",
+        "price": 215.69,
+        "volume": 2998.0
+      },
+      {
+        "market": "板橋區",
+        "price": 220.0,
+        "volume": 6.0
       },
       {
         "market": "高雄市",
-        "price": 244.4,
-        "volume": 108.0
+        "price": 232.7,
+        "volume": 312.0
       }
     ]
   }
