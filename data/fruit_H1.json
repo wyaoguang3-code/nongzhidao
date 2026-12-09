@@ -1,10 +1,10 @@
 {
   "code": "H1",
   "name": "柚子",
-  "updated_at": "2026-12-08T15:05:28.420977+08:00",
+  "updated_at": "2026-12-09T15:14:22.067569+08:00",
   "latest_price": {
-    "date": "2026-11-30",
-    "price": 12.0
+    "date": "2026-12-09",
+    "price": 37.0
   },
   "daily": [
     {
@@ -10386,6 +10386,11 @@
       "date": "2026-11-30",
       "price": 12.0,
       "volume": 250.0
+    },
+    {
+      "date": "2026-12-09",
+      "price": 37.0,
+      "volume": 72.0
     }
   ],
   "weekly": [
@@ -12623,6 +12628,11 @@
       "key": "2026-W49",
       "price": 12.0,
       "volume": 250.0
+    },
+    {
+      "key": "2026-W50",
+      "price": 37.0,
+      "volume": 72.0
     }
   ],
   "monthly": [
@@ -13430,6 +13440,11 @@
       "key": "2026-11",
       "price": 15.38,
       "volume": 11386.0
+    },
+    {
+      "key": "2026-12",
+      "price": 37.0,
+      "volume": 72.0
     }
   ],
   "yearly": [
@@ -13531,53 +13546,23 @@
     {
       "key": "2026",
       "price": 22.73,
-      "volume": 6015078.0
+      "volume": 6015150.0
     }
   ],
   "market_compare": {
-    "month": "2026-11",
+    "month": "2026-12",
     "markets_volume": [
       {
-        "market": "嘉義市",
-        "price": 15.92,
-        "volume": 9150.0
-      },
-      {
-        "market": "台北一",
-        "price": 15.39,
-        "volume": 1480.0
-      },
-      {
-        "market": "三重區",
-        "price": 7.0,
-        "volume": 456.0
-      },
-      {
-        "market": "台北二",
-        "price": 11.5,
-        "volume": 300.0
+        "market": "台中市",
+        "price": 37.0,
+        "volume": 72.0
       }
     ],
     "markets_price": [
       {
-        "market": "三重區",
-        "price": 7.0,
-        "volume": 456.0
-      },
-      {
-        "market": "台北二",
-        "price": 11.5,
-        "volume": 300.0
-      },
-      {
-        "market": "台北一",
-        "price": 15.39,
-        "volume": 1480.0
-      },
-      {
-        "market": "嘉義市",
-        "price": 15.92,
-        "volume": 9150.0
+        "market": "台中市",
+        "price": 37.0,
+        "volume": 72.0
       }
     ]
   }
