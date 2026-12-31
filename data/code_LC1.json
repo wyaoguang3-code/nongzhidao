@@ -1,17 +1,12 @@
 {
   "code": "LC1",
   "name": "包心白",
-  "updated_at": "2026-12-30T15:12:34.345831+08:00",
+  "updated_at": "2026-12-31T15:16:41.896500+08:00",
   "latest_price": {
-    "date": "2026-12-30",
-    "price": 23.45
+    "date": "2026-12-31",
+    "price": 23.27
   },
   "daily": [
-    {
-      "date": "2007-01-05",
-      "price": 14.76,
-      "volume": 217944.0
-    },
     {
       "date": "2007-01-06",
       "price": 14.66,
@@ -36379,15 +36374,20 @@
     },
     {
       "date": "2026-12-30",
-      "price": 23.45,
-      "volume": 96951.0
+      "price": 23.14,
+      "volume": 148217.0
+    },
+    {
+      "date": "2026-12-31",
+      "price": 23.27,
+      "volume": 86041.0
     }
   ],
   "weekly": [
     {
       "key": "2007-W01",
-      "price": 15.12,
-      "volume": 626822.0
+      "price": 15.31,
+      "volume": 408878.0
     },
     {
       "key": "2007-W02",
@@ -41601,15 +41601,15 @@
     },
     {
       "key": "2026-W53",
-      "price": 23.21,
-      "volume": 311323.0
+      "price": 23.15,
+      "volume": 448630.0
     }
   ],
   "monthly": [
     {
       "key": "2007-01",
-      "price": 8.96,
-      "volume": 6385006.0
+      "price": 8.75,
+      "volume": 6167062.0
     },
     {
       "key": "2007-02",
@@ -42803,15 +42803,15 @@
     },
     {
       "key": "2026-12",
-      "price": 15.6,
-      "volume": 5069686.0
+      "price": 15.79,
+      "volume": 5206993.0
     }
   ],
   "yearly": [
     {
       "key": "2007",
-      "price": 10.44,
-      "volume": 65173408.0
+      "price": 10.42,
+      "volume": 64955464.0
     },
     {
       "key": "2008",
@@ -42905,8 +42905,8 @@
     },
     {
       "key": "2026",
-      "price": 14.25,
-      "volume": 50734225.0
+      "price": 14.28,
+      "volume": 50871532.0
     }
   ],
   "market_compare": {
@@ -42914,18 +42914,23 @@
     "markets_volume": [
       {
         "market": "西螺鎮",
-        "price": 14.17,
-        "volume": 1470612.0
+        "price": 14.44,
+        "volume": 1519874.0
       },
       {
         "market": "台北一",
-        "price": 18.41,
-        "volume": 805922.0
+        "price": 18.57,
+        "volume": 830617.0
       },
       {
         "market": "溪湖鎮",
-        "price": 14.2,
-        "volume": 613176.0
+        "price": 14.41,
+        "volume": 629241.0
+      },
+      {
+        "market": "台北二",
+        "price": 18.62,
+        "volume": 393099.0
       },
       {
         "market": "永靖鄉",
@@ -42933,101 +42938,96 @@
         "volume": 390122.0
       },
       {
-        "market": "台北二",
-        "price": 18.48,
-        "volume": 382779.0
-      },
-      {
         "market": "屏東市",
-        "price": 14.43,
-        "volume": 251782.0
+        "price": 14.47,
+        "volume": 258866.0
       },
       {
         "market": "三重區",
-        "price": 15.26,
-        "volume": 201654.0
+        "price": 15.63,
+        "volume": 206814.0
       },
       {
         "market": "板橋區",
-        "price": 15.94,
-        "volume": 171427.0
+        "price": 16.28,
+        "volume": 177059.0
       },
       {
         "market": "桃 農",
-        "price": 11.53,
-        "volume": 153108.0
+        "price": 11.61,
+        "volume": 154448.0
       },
       {
         "market": "高雄市",
-        "price": 23.32,
-        "volume": 146536.0
+        "price": 23.37,
+        "volume": 150534.0
       },
       {
         "market": "台中市",
-        "price": 12.24,
-        "volume": 124903.0
+        "price": 12.36,
+        "volume": 126811.0
       },
       {
         "market": "鳳山區",
-        "price": 13.97,
-        "volume": 120200.0
+        "price": 14.03,
+        "volume": 121920.0
       },
       {
         "market": "宜蘭市",
-        "price": 15.69,
-        "volume": 107700.0
+        "price": 16.08,
+        "volume": 111950.0
       },
       {
         "market": "豐原區",
-        "price": 16.5,
-        "volume": 87240.0
+        "price": 16.66,
+        "volume": 90800.0
       },
       {
         "market": "台東市",
-        "price": 21.86,
-        "volume": 32306.0
+        "price": 22.01,
+        "volume": 33853.0
       },
       {
         "market": "花蓮市",
-        "price": 21.1,
-        "volume": 7655.0
+        "price": 21.02,
+        "volume": 8112.0
       },
       {
         "market": "南投市",
-        "price": 19.69,
-        "volume": 2564.0
+        "price": 19.66,
+        "volume": 2873.0
       }
     ],
     "markets_price": [
       {
         "market": "桃 農",
-        "price": 11.53,
-        "volume": 153108.0
+        "price": 11.61,
+        "volume": 154448.0
       },
       {
         "market": "台中市",
-        "price": 12.24,
-        "volume": 124903.0
+        "price": 12.36,
+        "volume": 126811.0
       },
       {
         "market": "鳳山區",
-        "price": 13.97,
-        "volume": 120200.0
-      },
-      {
-        "market": "西螺鎮",
-        "price": 14.17,
-        "volume": 1470612.0
+        "price": 14.03,
+        "volume": 121920.0
       },
       {
         "market": "溪湖鎮",
-        "price": 14.2,
-        "volume": 613176.0
+        "price": 14.41,
+        "volume": 629241.0
+      },
+      {
+        "market": "西螺鎮",
+        "price": 14.44,
+        "volume": 1519874.0
       },
       {
         "market": "屏東市",
-        "price": 14.43,
-        "volume": 251782.0
+        "price": 14.47,
+        "volume": 258866.0
       },
       {
         "market": "永靖鄉",
@@ -43036,53 +43036,53 @@
       },
       {
         "market": "三重區",
-        "price": 15.26,
-        "volume": 201654.0
+        "price": 15.63,
+        "volume": 206814.0
       },
       {
         "market": "宜蘭市",
-        "price": 15.69,
-        "volume": 107700.0
+        "price": 16.08,
+        "volume": 111950.0
       },
       {
         "market": "板橋區",
-        "price": 15.94,
-        "volume": 171427.0
+        "price": 16.28,
+        "volume": 177059.0
       },
       {
         "market": "豐原區",
-        "price": 16.5,
-        "volume": 87240.0
+        "price": 16.66,
+        "volume": 90800.0
       },
       {
         "market": "台北一",
-        "price": 18.41,
-        "volume": 805922.0
+        "price": 18.57,
+        "volume": 830617.0
       },
       {
         "market": "台北二",
-        "price": 18.48,
-        "volume": 382779.0
+        "price": 18.62,
+        "volume": 393099.0
       },
       {
         "market": "南投市",
-        "price": 19.69,
-        "volume": 2564.0
+        "price": 19.66,
+        "volume": 2873.0
       },
       {
         "market": "花蓮市",
-        "price": 21.1,
-        "volume": 7655.0
+        "price": 21.02,
+        "volume": 8112.0
       },
       {
         "market": "台東市",
-        "price": 21.86,
-        "volume": 32306.0
+        "price": 22.01,
+        "volume": 33853.0
       },
       {
         "market": "高雄市",
-        "price": 23.32,
-        "volume": 146536.0
+        "price": 23.37,
+        "volume": 150534.0
       }
     ]
   }
