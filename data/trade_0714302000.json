@@ -1,10 +1,10 @@
 {
   "code": "0714302000",
   "name": "山藥",
-  "updated_at": "2026-08-26T14:00:49.933193+08:00",
-  "source": "https://agrstat.moa.gov.tw/sdweb/public/trade/TradeCoa.aspx",
+  "updated_at": "2026-12-31T18:37:18.822343+08:00",
+  "source": "https://agrstat.moa.gov.tw/moasdweb/inquire/TradeCoa.aspx",
   "params": {
-    "date_range": "105/01 - 115/07",
+    "date_range": "105/01 - 115/11",
     "cycle": "年月",
     "ie_type": "出口",
     "currency": "新台幣",
@@ -1730,6 +1730,10 @@
         "115-07": {
           "w": 0.0,
           "v": 7.0
+        },
+        "115-08": {
+          "w": 0.0,
+          "v": 9.0
         }
       }
     },
