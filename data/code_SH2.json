@@ -1,10 +1,10 @@
 {
   "code": "SH2",
   "name": "綠竹筍",
-  "updated_at": "2027-01-01T14:04:05.227262+08:00",
+  "updated_at": "2027-01-02T14:03:35.843148+08:00",
   "latest_price": {
-    "date": "2027-01-01",
-    "price": 227.3
+    "date": "2027-01-02",
+    "price": 340.99
   },
   "daily": [
     {
@@ -29211,6 +29211,11 @@
       "date": "2027-01-01",
       "price": 227.3,
       "volume": 158.0
+    },
+    {
+      "date": "2027-01-02",
+      "price": 340.99,
+      "volume": 109.0
     }
   ],
   "weekly": [
@@ -34411,8 +34416,8 @@
     },
     {
       "key": "2026-W53",
-      "price": 223.16,
-      "volume": 478.0
+      "price": 245.04,
+      "volume": 587.0
     }
   ],
   "monthly": [
@@ -35618,8 +35623,8 @@
     },
     {
       "key": "2027-01",
-      "price": 227.3,
-      "volume": 158.0
+      "price": 273.71,
+      "volume": 267.0
     }
   ],
   "yearly": [
@@ -35725,8 +35730,8 @@
     },
     {
       "key": "2027",
-      "price": 227.3,
-      "volume": 158.0
+      "price": 273.71,
+      "volume": 267.0
     }
   ],
   "market_compare": {
@@ -35734,15 +35739,25 @@
     "markets_volume": [
       {
         "market": "台北一",
-        "price": 227.3,
-        "volume": 158.0
+        "price": 279.18,
+        "volume": 217.0
+      },
+      {
+        "market": "台北二",
+        "price": 250.0,
+        "volume": 50.0
       }
     ],
     "markets_price": [
       {
+        "market": "台北二",
+        "price": 250.0,
+        "volume": 50.0
+      },
+      {
         "market": "台北一",
-        "price": 227.3,
-        "volume": 158.0
+        "price": 279.18,
+        "volume": 217.0
       }
     ]
   }
